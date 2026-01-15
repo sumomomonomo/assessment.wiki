@@ -9,3 +9,7 @@ Welcome to the assessment wiki!
 ## 診断結果
 
 [こちら](Results)
+
+##診断ページ
+
+[こちらのリンクから遊べます](https://sumomomonomo.github.io/assessment/assessment.html)
